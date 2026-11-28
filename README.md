@@ -2,7 +2,7 @@
 
 **悪夢を、遊ぶ。**
 
-▶ **[ブラウザで遊ぶ](https://superdeterminism-dream.sunny-seed-0354.chatgpt.site)**
+▶ **[ブラウザで遊ぶ](https://masato-lab.pages.dev/apps/superdeterminism/)**
 
 ![SUPERDETERMINISM ゲーム画面](assets/gameplay.jpg)
 
